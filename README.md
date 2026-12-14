@@ -14,8 +14,6 @@ Large retailers need faster insight into customer behavior. This project enriche
 - [Technology Stack](#technology-stack)
 - [Getting Started](#getting-started)
 - [Running the Pipeline](#running-the-pipeline)
-- [Example Questions](#example-questions)
-- [Repository Status](#repository-status)
 
 ## Overview
 
