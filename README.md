@@ -195,17 +195,10 @@ SOURCE Queries.sql;
 python -m streamlit run dashboard.py
 ```
 
-## Example Questions
+<img width="1440" height="1610" alt="overview" src="https://github.com/user-attachments/assets/eeaaeb01-7034-42dd-8d8a-7ef94c79c37c" />
+<img width="1440" height="1881" alt="product_analytics" src="https://github.com/user-attachments/assets/98d7eebe-f698-4029-82f2-759b19f14b3e" />
 
-The warehouse and dashboard can answer questions such as:
 
-- Which products earn the most on weekdays versus weekends by month?
-- How do purchases vary by gender, age group, and city category?
-- What is month-over-month sales growth for each product category?
-- Which products are most often purchased together?
-- On which days did a product's sales exceed twice its average?
-- How does quarterly sales performance compare across stores?
 
-## Repository Status
 
-The repository currently contains the project documentation only. The CSV datasets, Python scripts, SQL schema, OLAP query files, and dashboard source referenced in this README need to be added to the repository before the pipeline can be run directly.
+
